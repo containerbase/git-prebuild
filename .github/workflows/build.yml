@@ -41,6 +41,8 @@ jobs:
 
       - run: pnpm oxfmt
 
+      - run: pnpm lint:markdown
+
       - name: shellcheck
         if: ${{ github.event_name != 'merge_group' }}
         uses: reviewdog/action-shellcheck@950c9d71535c8c49e5c029c33a438ade63b9009c # v1.35.1
