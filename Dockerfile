@@ -6,7 +6,7 @@ ARG DISTRO=noble
 #--------------------------------------
 # base images
 #--------------------------------------
-FROM ghcr.io/containerbase/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391 AS build-noble
+FROM ghcr.io/containerbase/ubuntu:24.04@sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb AS build-noble
 
 
 #--------------------------------------
