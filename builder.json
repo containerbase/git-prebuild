@@ -6,7 +6,7 @@
   "versioning": "semver",
   "extractVersion": "^v(?<version>\\d+\\.\\d+\\.\\d+)$",
   "startVersion": "2.48.0",
-  "allowedVersions": "<=2.56",
+  "allowedVersions": "<=2.98",
   "ignoredVersions": [],
   "reverse": true,
   "test": "bin/test.sh"
